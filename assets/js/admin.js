@@ -73,7 +73,7 @@
 		}
 
 		$input.on( 'input', function () {
-			var term = $.trim( $( this ).val() );
+			var term = $( this ).val().trim();
 
 			window.clearTimeout( timer );
 
