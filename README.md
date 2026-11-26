@@ -130,6 +130,11 @@ By default your member, transaction, reward, and redemption data is kept, so rei
 
 ## 📝 Changelog
 
+### 1.0.1
+
+- Replaced deprecated `jQuery.trim()` with native `String.trim()` for jQuery 4 compatibility.
+- Tested up to WordPress 7.2.
+
 ### 1.0.0
 
 - Initial release.

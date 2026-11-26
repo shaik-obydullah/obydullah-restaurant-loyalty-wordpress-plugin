@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Obydullah Restaurant Loyalty
  * Description: Restaurant loyalty program with points, stamps, or visit tracking, staff-recorded transactions, rewards, and a member portal.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: Shaik Obydullah
  * Author URI: https://obydullah.com
  * Text Domain: obydullah-restaurant-loyalty
@@ -16,7 +16,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('OBYDRELO_VERSION', '1.0.0');
+define('OBYDRELO_VERSION', '1.0.1');
 
 define('OBYDRELO_FILE', __FILE__);
 define('OBYDRELO_PATH', plugin_dir_path(__FILE__));
